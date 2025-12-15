@@ -15,6 +15,7 @@ We also ask to respect the pep8 convention: https://pep8.org.
 This will be enforced with `flake8`. You can check that there is no flake8
 errors by calling `flake8` at the root of the repo.
 """
+
 import numpy as np
 
 
@@ -40,15 +41,15 @@ def max_index(X):
     i = 0
     j = 0
 
-    #If the X is not a numpy array
+    # If the X is not a numpy array
     if type(X) is not np.ndarray:
         raise ValueError("The input is not a numpy array")
 
-    #If the shape is not 2D
+    # If the shape is not 2D
     if len(X.shape) != 2:
         raise ValueError("The shape is not 2D")
-    
-    #Row and column index of the maximum
+
+    # Row and column index of the maximum
     indices = np.argwhere(X == X.max())
     i = int(indices[0][0])
     j = int(indices[0][1])
